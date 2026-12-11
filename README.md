@@ -4,8 +4,8 @@
 **AOHAI · Sandisolar · Megatron · Coretech NewGen**.
 Схема потоків енергії на всю ширину з фіксованою висотою.
 
-![Wide](images/Screenshot 2026-12-11 110812.png)
-![Mobile](images/mobile.png)
+![Wide](images/wide.png)
+![Mobile](images/mobile2.png)
 
 ## Можливості
 
